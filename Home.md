@@ -1,22 +1,113 @@
-Welcome to the CS3300-Teams_work wiki!
+### Welcome to the CS3300-Teams_work wiki!
 
-Team -
-David Klunk
-Andrew Stokey
-Damon Domke
-Camilla Lucero
+**Team -**
+
+* David Klunk
+* Andrew Stokey
+* Damon Domke
+* Camilla Lucero
 
 # Table of Contents
-(This is where we will lay out each category of information along with hyperlinks to the section they are found)
+
+1. Django Environment Setup
+
+2. Create Local Git and Github Repository
 
 
 
 
-# Begin first portion of tasking/information required for GE purposes
+
+
+
+
+
+
+
+
+
+# Django Environment Setup
+**1. Application Setup:**
+
+_* For windows:_
+
+Begin by opening up Command Prompt/Bash/Powershell (Whichever you prefer and know best)
+
+Navigate to your C-drive and make a directory called CS3300 (Or whatever directory you plan on hosting your project)
+
+Navigate into this directory and create a new directory called portfolio
+
+**2. Create and activate virtual environment:**
+
+Run the following command(s): 
+python3 -m venv [name of virtual environment]
+source [name of virtual environment]/bin/active (bin is often Scripts)
+
+**3. Install Django(v4.2) in the virtual environment:**
+
+Run the command:
+pip install Django==4.2
+
+**4. Ensure pip is upgraded:**
+
+Run the command:
+python3 -m pip install --upgrade pip
+
+**5. Create Django project:**
+
+Run the command:
+django-admin startproject [project name]
+
+** NOTE: ** (You can reorder directories)
+
+* From terminal:
+* mv [project_name]/manage.py ./ (./ moves the manage.py up one directory)
+* mv [project_name]/[project_name]/* [project_name] (Moves all files within [project_name] to newly created [project_name] directory)
+* rm -r [project_name]/[project_name] (removes extra excess directory once all files are relocated)
+
+**6. Run server (ignore migration warnings for now)**
+
+Run command:
+python manage.py runserver
+
+**7. Open browser of choice and navigate to: http://localhost:8000/**
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/729a4f74-0784-4b0e-91a0-0eb976b6cb16)
+
+(The following image should show when your run your Django server. Will need updated information/troubleshooting steps if this doesn't come up)
+
+**8. Open another Bash/Command Prompt/Powershell window:** 
+
+(Leave terminal open after running command in Line 6 or server will crash)
+From new terminal window create a requirements.txt file
+
+** Note ** 
+Depending on terminal of choice, you may have to make the .txt file before the following command. 
+
+Run the command:
+pip freeze > requirements.txt
+
+** Note **
+The requirements.txt file is where we store the current software and package versions to maintain reproducibility and portability.
+
+# Create Local Git and Github Repository:
+
+
 
 
 
 # Resources/Works Cited
+
+**Django Environment Setup Resources:**
+
+* [Django Development Setup](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment)
+
+* [Python Virtual Environment](https://python.land/virtual-environments/virtualenv)
+
+* [Virtual Environment Wrapper](https://virtualenvwrapper.readthedocs.io/en/latest/index.html)
+
+* [Pip Freeze (Requirements.txt generation)](https://note.nkmk.me/en/python-pip-list-freeze/)
+
+**GitHub Local and Remote Repository Setup Resources:**
 
 
 
