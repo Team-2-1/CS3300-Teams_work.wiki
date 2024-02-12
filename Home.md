@@ -98,7 +98,26 @@ pip freeze > requirements.txt
 ** Note **
 The requirements.txt file is where we store the current software and package versions to maintain reproducibility and portability.
 
-# Create Local Git and Github Repository:
+# Create Local Git and Github Repository (Camilla):
+
+1. Create a folder where you plan to store your Django project file
+
+2. Enter git bash/ terminal/ command prompt (whatever you wish to use for git and github commits) and navigate to the file in step 1
+
+3. Initialize your github repository using the following command: 'git init'
+
+4. Before you do your initial commit, you MUST create a '.gitignore' file in order to prevent github from committing files that are not
+   inherently relevant to to your project, such as django framework changes, pycache changes, pip logs, etc.
+      - This file is the one I used [Git Ignore File](https://github.com/github/gitignore/blob/main/Python.gitignore)
+      - I added '/djvenv' and 'djvenv/' under the 'Django Stuff' header.
+    
+   Within gitbash, navigate to your github repository, and do the follow command: 'touch .gitignore'
+   Use a file editor, I used VIM via 'vim .gitignore', to enter the file. Copy your .gitignore information and press 'P' within vim to paste
+   it. Type ':wq' to save.
+
+5. Do your initial commit via the following command sequence: 'git add .', 'git commit -m [description]', 'git push'
+
+ 
 
 
 
@@ -118,6 +137,7 @@ The requirements.txt file is where we store the current software and package ver
 
 **GitHub Local and Remote Repository Setup Resources:**
 
+* [.gitignore File Format](https://github.com/github/gitignore/blob/main/Python.gitignore)
 
 
 
