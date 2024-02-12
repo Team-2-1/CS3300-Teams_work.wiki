@@ -42,6 +42,15 @@ Run the following command(s):
 python3 -m venv [name of virtual environment]
 source [name of virtual environment]/bin/active (bin is often Scripts)
 
+**Note: (Camilla)** If these commands give any error pertaining to py or python3 not being a valid command,
+check your system environment variables! 
+1. Find and copy the path to your python executable (The thing you downloaded to allow python to run on your machine)
+2. Go into your window search bar and search for "Edit the system environment variables".
+3. Click 'Environment Variables' in the bottom right
+4. Navigate to the tab called 'Path'
+5. Click 'New' and paste your python exe path, and save. 
+6. Restart your system and attempt the above command again. 
+
 **3. Install Django(v4.2) in the virtual environment:**
 
 Run the command:
