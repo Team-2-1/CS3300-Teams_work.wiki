@@ -111,7 +111,7 @@ The requirements.txt file is where we store the current software and package ver
       - This file is the one I used [Git Ignore File](https://github.com/github/gitignore/blob/main/Python.gitignore)
       - I added '/djvenv' and 'djvenv/' under the 'Django Stuff' header.
     
-   Within gitbash, navigate to your github repository, and do the follow command: 'touch .gitignore'
+   Within gitbash, navigate to your github repository, and do the follow command: 'touch .gitignore'.
    Use a file editor, I used VIM via 'vim .gitignore', to enter the file. Copy your .gitignore information and press 'P' within vim to paste
    it. Type ':wq' to save.
 
