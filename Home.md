@@ -133,8 +133,15 @@ The requirements.txt file is where we store the current software and package ver
 
 # Create Portfolio Application: 
 1. Activate your python virtual environment.
-   - djvenv\Scripts\activate.bat (Windows)
-   - source djvenv/bin/activate (Mac/Linux)
+      - djvenv\Scripts\activate.bat (Windows)
+      - source djvenv/bin/activate (Mac/Linux)
+2. From the portfolio folder 
+      - django-admin startapp portfolio_app
+3. Open your settings.py file, portfolio/django_project/settings.py, and add your app to the INSTALLED_APPS list
+      - Include single quotes around the app name and a comma after the closing quote: 'portfolio_app',
+4. Add support for authentication
+      - AUTHENTICATION_BACKENDS = [ 'django.contrib.auth.backends.ModelBackend', ]
+
 
  
 
