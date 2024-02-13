@@ -36,11 +36,14 @@ Navigate to your C-drive and make a directory called CS3300 (Or whatever directo
 
 Navigate into this directory and create a new directory called portfolio
 
+Tip: (Damon) To navigate directly to a location use the Set-location command with your pathway as the argument
+
 **2. Create and activate virtual environment:**
 
 Run the following command(s): 
 python3 -m venv [name of virtual environment]
 source [name of virtual environment]/bin/active (bin is often Scripts)
+(Damon) Ensure executables permitted by the "admin" of the computer, otherwise errors will occur. On windows this can be done by running in administrator mode and using the command Get-ExecutionPolicy to check. and Set-ExecutionPolicy to change.
 
 **Note: (Camilla)** If these commands give any error pertaining to py or python3 not being a valid command,
 check your system environment variables! 
@@ -49,7 +52,10 @@ check your system environment variables!
 3. Click 'Environment Variables' in the bottom right
 4. Navigate to the tab called 'Path'
 5. Click 'New' and paste your python exe path, and save. 
+(Damon) You can find this path by certifying the correct python command (i.e. py, python or python3) and using the command where with your python version as the argument (ex: where py) 
 6. Restart your system and attempt the above command again. 
+
+(Damon) **The above fix will not work until the powershell is rebooted**
 
 **3. Install Django(v4.2) in the virtual environment:**
 
@@ -60,6 +66,7 @@ pip install Django==4.2
 
 Run the command:
 python3 -m pip install --upgrade pip
+(Damon) If pip comes up as invalid, follow steps 2.1-2.6 above for an identical solution.
 
 **5. Create Django project:**
 
@@ -72,11 +79,13 @@ django-admin startproject [project name]
 * mv [project_name]/manage.py ./ (./ moves the manage.py up one directory)
 * mv [project_name]/[project_name]/* [project_name] (Moves all files within [project_name] to newly created [project_name] directory)
 * rm -r [project_name]/[project_name] (removes extra excess directory once all files are relocated)
+(Damon) Note: Failure to follow these directions precisely could result in Django project corruption and lead to repeating the process from step 2.  
 
 **6. Run server (ignore migration warnings for now)**
 
 Run command:
 python manage.py runserver
+(Damon) If you receive an error that python cannot be found (on windows), search app execution aliases and turn app installer off for python.exe and python3.exe
 
 **7. Open browser of choice and navigate to: http://localhost:8000/**
 
