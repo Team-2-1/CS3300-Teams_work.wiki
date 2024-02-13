@@ -133,8 +133,8 @@ The requirements.txt file is where we store the current software and package ver
 
 # Create Portfolio Application: 
 1. Activate your python virtual environment
--djvenv\Scripts\activate.bat (Windows)
--source djvenv/bin/activate (Mac/Linux)
+   -djvenv\Scripts\activate.bat (Windows)
+   -source djvenv/bin/activate (Mac/Linux)
 
  
 
