@@ -131,6 +131,11 @@ The requirements.txt file is where we store the current software and package ver
 
 5. Do your initial commit via the following command sequence: 'git add .', 'git commit -m [description]', 'git push'
 
+# Create Portfolio Application: 
+1. Activate your python virtual environment
+-djvenv\Scripts\activate.bat (Windows)
+-source djvenv/bin/activate (Mac/Linux)
+
  
 
 
