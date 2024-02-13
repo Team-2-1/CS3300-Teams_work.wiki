@@ -175,7 +175,12 @@ The requirements.txt file is where we store the current software and package ver
       - This will be resolved in the next step.
 
 
-# Create HTML Template
+# Create HTML Template: (Damon)
+1. Create folder called templates in portfolio_app
+2. Create folder called portfolio_app in templates
+3. Create a base_template.html file in the templates/portfolio_app folder that will contain the html for every page. 
+Note: The blocktags {$ block content %} and {% endblock %} allow for inheritance
+4. Add the following code to base_template.html
 
 
 # Add Static Files: (David)
