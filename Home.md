@@ -36,13 +36,14 @@ Navigate to your C-drive and make a directory called CS3300 (Or whatever directo
 
 Navigate into this directory and create a new directory called portfolio
 
-Tip: (Damon) To navigate directly to a location use the Set-location command with your pathway as the argument
+(Damon) Tip: To navigate directly to a location use the Set-location command with your pathway as the argument
 
 **2. Create and activate virtual environment:**
 
 Run the following command(s): 
 python3 -m venv [name of virtual environment]
 source [name of virtual environment]/bin/active (bin is often Scripts)
+
 (Damon) Ensure executables permitted by the "admin" of the computer, otherwise errors will occur. On windows this can be done by running in administrator mode and using the command Get-ExecutionPolicy to check. and Set-ExecutionPolicy to change.
 
 **Note: (Camilla)** If these commands give any error pertaining to py or python3 not being a valid command,
