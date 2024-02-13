@@ -166,7 +166,7 @@ The requirements.txt file is where we store the current software and package ver
 
 * [.gitignore File Format](https://github.com/github/gitignore/blob/main/Python.gitignore)
 
-** URI path and view
+** URI path and view:**
 
 * [Crash Course Tutorials - Video](https://www.youtube.com/watch?v=QvTyqta3OJo&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=3&t=1s)
 * [Mozilla - Creating our Homepage](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Home_page)
