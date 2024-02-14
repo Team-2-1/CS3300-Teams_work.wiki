@@ -2,8 +2,8 @@
 
 **Team -**
 
-* David Klunk
-* Andrew Stokey
+* David Klunk (Scrum Lead)
+* Andrew Stokey (Tech Lead)
 * Damon Domke
 * Camilla Lucero
 
