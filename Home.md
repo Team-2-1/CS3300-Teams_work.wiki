@@ -35,7 +35,7 @@
 
 
 
-# Django Environment Setup
+# Django Environment Setup ((Andrew))
 **1. Application Setup:**
 
 _* For windows:_
