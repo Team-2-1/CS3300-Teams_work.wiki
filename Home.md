@@ -13,6 +13,16 @@
 
 2. Create Local Git and Github Repository
 
+3. Create Portfolio Application
+
+4. Define URI path and view
+
+5. Create HTML Template
+
+6. Add Static Files
+
+7. Works Cited/References
+
 
 
 
@@ -132,52 +142,86 @@ The requirements.txt file is where we store the current software and package ver
 5. Do your initial commit via the following command sequence: 'git add .', 'git commit -m [description]', 'git push'
 
 # Create Portfolio Application: (David)
+
 1. Activate your python virtual environment.
+
       - djvenv\Scripts\activate.bat (Windows)
       - source djvenv/bin/activate (Mac/Linux)
+
 2. From the portfolio folder 
+
       - django-admin startapp portfolio_app
+
 3. Open your settings.py file, portfolio/django_project/settings.py, and add your app to the INSTALLED_APPS list
+
       - Include single quotes around the app name and a comma after the closing quote: 'portfolio_app',
+
 4. Add support for authentication
+
       - AUTHENTICATION_BACKENDS = [ 'django.contrib.auth.backends.ModelBackend', ]
 
 
  
 # Define URI path and view: (David)
+
 1. Open portfolio/django_project/urls.py
+
 2. add include to the import from django.urls
+
       - from django.urls import path, include
+
 3. Connect the django_project/urls to the portfolio_app/urls
+
       - path('', include('portfolio_app.urls')),
+
 4. Open portfolio/portfolio_app/views.py
+
 5. Update the views.py with the following
+
       - from django.shortcuts import render
       - from django.http import HttpResponse
+
 6. Define the path to the index page for portfolio_app
+
       - in views.py add `def index(request):` with the following definition
       - return HttpResponse('home page')
       - This defines that when the index path is called, an http response is generated indicating that you are on the home page
+
 7. Create a new file within portfolio_app titled urls.py
+
 8. Create the imports that connect this to the views.py we just edited
+
       - from django.urls import path
       - from . import views
+
 9. Create an array that will contain all of the url patterns the app will eventually include
+
       - urlpatterns = []
+
 10. Within the array add a path for the index
+
       - path('', views.index, name='index'),
+
 11. Use python.exe manage.py runserver to run the server and navigate to http://127.0.0.1:8000 should result in a message reading "home page" to display
+
       - python.exe manage.py runserver works on windows machines, may require slight modification for Mac/Linux
+
 12. In portfolio_app/views.py modify the defined index(request) to the following: 
+
       - return render( request, 'portfolio_app/index.html')
+
 13. If you navigate to http://127.0.0.1:8000 at this point you will receive an error
+
       - This is because index.html has not been created yet, generating an error for an unmatched resource
       - This will be resolved in the next step.
 
 
 # Create HTML Template: (Damon)
+
 1. Create folder called templates in portfolio_app
+
 2. Create folder called portfolio_app in templates
+
 3. Create a base_template.html file in the templates/portfolio_app folder that will contain the html for every page. 
 Note: The blocktags {$ block content %} and {% endblock %} allow for inheritance
 
@@ -210,26 +254,44 @@ Tip: Download the Django Template extension for easier formatting of code
 
 
 # Add Static Files: (David)
+
 1. In the base portfolio folder create a new folder titled static
+
 2. In the newly created static folder create a new folder titled images
+
       - The path to the images folder should be portfolio/static/images
+
 3. Add a logo this folder
+
       - Previous steps in HTML referenced this file as uccs_logo.gif
       - If you choose a different name for the image, ensure HTML is updated with modification
+
 4. In portfolio/django_project/settings.py add `import os` to the top of the file
+
 5. Add variable for including the path to the static images to bottom of settings.py
+
       - STATIC_URL = 'static/'
+
 6. Create an array that will build this path 
+
       - STATICFILES_DIRS = [ os.path.join(BASE_DIR, 'static') ]
+
 7. Add variable for location of images
+
       - MEDIA_URL = '/images/'
+
 8. In portfolio_app/templates/portfolio_app/base_template.html add access to static images at the top
+
       - {% load static %}
+
 9. Replace navbar brand with uploaded static image
+
       - <a class="navbar-brand" href="#">Navbar</a>
       - replace with
       - <img src="{% static 'images/uccs_logo.gif' %}">
+
 10. Save and reopen http://127.0.0.1:8000
+
 11. You should now see the image you selected above the navigation links
 
 
@@ -255,18 +317,22 @@ Tip: Download the Django Template extension for easier formatting of code
 
 * [.gitignore File Format](https://github.com/github/gitignore/blob/main/Python.gitignore)
 
-** URI path and view:**
+**URI path and view:**
 
 * [Crash Course Tutorials - Video](https://www.youtube.com/watch?v=QvTyqta3OJo&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=3&t=1s)
+
 * [Mozilla - Creating our Homepage](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Home_page)
 
-** Create HRML Template: **
+**Create HRML Template:**
+
 * [Navbar Bookstrat v5.3 (https://getbootstrap.com/docs/5.3/components/navbar/)
+
 * {Stackoverflow help for Django Templates] (https://stackoverflow.com/questions/42170561/vscode-html-autoformat-on-django-template)
 
-** Add Static Files:**
+**Add Static Files:**
 
 * [Static Files and Images - Video](https://www.youtube.com/watch?v=kqyfEz7TNI0&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=4)
+
 * [Common pathname manipulations](https://docs.python.org/3/library/os.path.html)
 
 
