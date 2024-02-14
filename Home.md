@@ -180,7 +180,33 @@ The requirements.txt file is where we store the current software and package ver
 2. Create folder called portfolio_app in templates
 3. Create a base_template.html file in the templates/portfolio_app folder that will contain the html for every page. 
 Note: The blocktags {$ block content %} and {% endblock %} allow for inheritance
+
+Tip: HTML files can be made directly by right clicking in the needed folder and typing the name of the fimle with the .html extension. VS code will automatically convert this
+
 4. Add the following code to base_template.html
+
+![Picture1](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/7705dbe0-2aad-440a-97f7-f467bc0022a8)
+
+![Picture2](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/08782284-4ac5-416f-ab69-ee1884a8e383)
+
+![Picture3](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/5043bb48-462a-4a2e-a67e-1a031c5f44ac)
+
+Tip: Download the Django Template extension for easier formatting of code
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/f6356ad5-62bb-45f2-a4e8-ac8d091619b7)
+
+5.Create an index.html file in the templates/portfolio_app folder to be the home page of the app
+
+6. Add the following code
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/2e761bc5-d7e9-4049-9a14-3fbde11bf7b6)
+
+7. Restart our server and open http://127.0.0.1:8000 and you should see your index.html using the base_template.html. For example:
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/49739b49-0e15-4241-b620-b309acb1bd2b)
+
+6. Version on your sprint01 branch and update your remote repository
+
 
 
 # Add Static Files: (David)
@@ -233,6 +259,10 @@ Note: The blocktags {$ block content %} and {% endblock %} allow for inheritance
 
 * [Crash Course Tutorials - Video](https://www.youtube.com/watch?v=QvTyqta3OJo&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=3&t=1s)
 * [Mozilla - Creating our Homepage](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Home_page)
+
+** Create HRML Template: **
+* [Navbar Bookstrat v5.3 (https://getbootstrap.com/docs/5.3/components/navbar/)
+* {Stackoverflow help for Django Templates] (https://stackoverflow.com/questions/42170561/vscode-html-autoformat-on-django-template)
 
 ** Add Static Files:**
 
