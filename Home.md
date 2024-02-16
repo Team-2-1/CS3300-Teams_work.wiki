@@ -64,7 +64,8 @@ check your system environment variables!
 4. Navigate to the tab called 'Path'
 5. Click 'New' and paste your python exe path, and save. 
 
-(Damon) You can find this path by certifying the correct python command (i.e. py, python or python3) and using the command where with your python version as the argument (ex: where py) 
+**(Damon) You can find this path by certifying the correct python command (i.e. py, python or python3) and using the command where with your python version as the argument (ex: where py)** 
+
 6. Restart your system and attempt the above command again. 
 
 (Damon) **The above fix will not work until the powershell is rebooted**
