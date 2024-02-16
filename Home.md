@@ -326,19 +326,15 @@ Tip: Download the Django Template extension for easier formatting of code
 
 **Create HRML Template:**
 
-* [Navbar Bookstrat v5.3 (https://getbootstrap.com/docs/5.3/components/navbar/)
+* [Navbar HTML Template](https://getbootstrap.com/docs/5.3/components/navbar/)
 
-* {Stackoverflow help for Django Templates] (https://stackoverflow.com/questions/42170561/vscode-html-autoformat-on-django-template)
+* [Stackoverflow help for Django Templates](https://stackoverflow.com/questions/42170561/vscode-html-autoformat-on-django-template)
 
 **Add Static Files:**
 
-* [Static Files and Images - Video]
+* [Static Files and Images - Video](https://www.youtube.com/watch?v=kqyfEz7TNI0&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=4) 
 
-( https://www.youtube.com/watch?v=kqyfEz7TNI0&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=4 )
-
-* [Common pathname manipulations]
-
-( https://docs.python.org/3/library/os.path.html )
+*  [Common pathname manipulations](https://docs.python.org/3/library/os.path.html) 
 
 
 
