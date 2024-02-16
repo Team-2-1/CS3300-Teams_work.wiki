@@ -333,9 +333,11 @@ Tip: Download the Django Template extension for easier formatting of code
 **Add Static Files:**
 
 * [Static Files and Images - Video]
+
 ( https://www.youtube.com/watch?v=kqyfEz7TNI0&list=PL-51WBLyFTg2vW-_6XBoUpE7vpmoR3ztO&index=4 )
 
 * [Common pathname manipulations]
+
 ( https://docs.python.org/3/library/os.path.html )
 
 
