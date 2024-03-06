@@ -2,10 +2,12 @@
 
 **Contributors**
 
-* Damon Domke                 - Part 1 and 5
-* Camilla Lucero (Scrum Lead) - Part 3
-* David Klunk (Tech Lead)     -Part 2
-* Andrew Stokey               -Part 4
+(Scrum Lead)
+
+* Damon Domke                 - 
+* Camilla Lucero              - 
+* David Klunk (Tech Lead)     -
+* Andrew Stokey               -
 
 # Table of Contents
 
