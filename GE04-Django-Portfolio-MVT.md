@@ -68,3 +68,5 @@ When in the main branch run:
 merge your_sprint_branch_here
 
 # Resources
+1. Setting Up Bootstrap 
+    * https://ngangasn.com/how-to-use-bootstrap-5-with-django-the-right-way/?expand_article=1#google_vignette 
