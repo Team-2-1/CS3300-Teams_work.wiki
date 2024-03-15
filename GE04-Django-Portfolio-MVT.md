@@ -31,14 +31,18 @@
 
 # 1. Setup Bootstrap
 1. Begin by activating your Django Environment using the following command: 
-2. Now, enter the following command to start the download of Bootstrap5 (not v5, they are different and may not work): 
+2. Now, enter the following command to start the download of Bootstrap5 (not v5, they are different and may not work): 'pip install django-bootstrap5'
 3. Once installed, now implement the following text into your settings.py file within your portfolio_app:
       * ‘django_bootstrap5’ - Into your installed_apps body.
+
          <img width="387" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/8065ae8e-1084-47d8-8611-81aed0caf7c9">
 4. Now, implement the following text into your base_template.html file
      * '{% load django_bootstrap5 %}' - Into the top of this file.
+
         <img width="179" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/2cf006e6-5324-4f0b-a8a0-760897dffea0">
      * '{% bootstrap_css %} {% bootstrap_javascript %} {% bootstrap_messages %}' - Into the <head> html tags
+        
+       
         <img width="296" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/91ec697f-6d37-4fad-b8ac-59e1b1824f71">
 5. You may want to go back into your djvenv terminal and do 'pip freeze > 'requirements.txt'' In order to update your requirements. This is not necessary, but I did so since we downloaded a new tool. 
 # 2. Style
