@@ -5,7 +5,7 @@
 (Scrum Lead)
 
 * Damon Domke  (Scrum Coach)  - 
-* Camilla Lucero              - 
+* Camilla Lucero              - Sections 1,2,3
 * David Klunk (Tech Lead)     -
 * Andrew Stokey               -
 
