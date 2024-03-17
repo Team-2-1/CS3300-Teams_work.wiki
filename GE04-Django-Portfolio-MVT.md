@@ -6,7 +6,7 @@
 
 * Damon Domke  (Scrum Coach)  - 
 * Camilla Lucero              - Sections 1,2,3
-* David Klunk (Tech Lead)     -
+* David Klunk (Tech Lead)     - Section 7,8
 * Andrew Stokey               -
 
 # Table of Contents
@@ -56,8 +56,64 @@
 # 6. Delete Form
 
 # 7. Student List
+## For this project I used Class Based Views
+1. In views.py include the following files
+   from django.views.generic import ListView
+   from django.views.generic import DetailView(This is for the Detail Pages)
+## This imports the generic class based views that Django has prepared for use.
+2. In views.py define a new class
+   class StudentListView(ListView):
+      model = Student
+## This creates a class that inherits from the Django ListView class
+## We then inform the class that the model it is representing is the Student model defined in models.py
+3. By default, Django is expecting an html document in the form of classname_list.html, in this case student_list.html
+4. Create student_list.html 
+5. Within student_list.html, within the block context headings, we need to create the form. 
+6. There can be multiple students displayed here, so I start with a loop
+   {% if student_list %}
+7. Within this loop I populate an unordered list <ul> with
+   {% for student in student_list %}
+      <li>
+           <a href="{{ student.get_absolute_url }}">{{ student.name }}</a>
+      <li>
+   {% endfor %}
+## This creates a list of students and includes a link to that student's individual details page, calling the get_absolute_url method defined in the model. 
+8. I set up a condition for if there are no students registerd 
+   {% else %}
+      <p>There are no students registered.</p>
+   {% endif %}
+9. And close the block content
+   {% endblock %}
+10. In urls.py, create a path for this html
+   path("students/", StudentListView.as_view(), name='students'),
+## This connects the link from index.html to the student detail page.
+
 
 # 8. Student Detail Page
+1. In views.py include the following files
+   from django.views.generic import ListView
+   from django.views.generic import DetailView(This is for the Detail Pages)
+## This imports the generic class based views that Django has prepared for use.
+
+2. Create a class for the DetailView using the generic classes provided by Django
+   class StudentDetailView(DetailView):
+      model = Student
+## This creates a class that inherits from the Django DetailView class
+## We then inform the class that the model it is representing is the Student model defined in models.py
+
+3. By default, Django is expecting an html document in the form of classname_detail.html, in this case student_detail.html
+4. Create student_detail.html 
+5. Within student_detail.html, within the block context headings, we need to create the form. 
+6. This view will only operate on a single student and display only a single portfolio
+7. Within the block context we defined what we want to see in the details for the student
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/8378c7d6-a3ab-4853-b725-d3d602bd14d4)
+8. The paragraph, <p></p> fields display the text for the required attributes: Email, Major, Portfolio
+9. In the Portfolio field we need to include a link to the students portfolio
+   <a href="{{ student.portfolio.get_absolute_url }}/portfolio_form">
+## This link creates the URL including the absolute url for the students portfolio, defined in the portfolio model, and appends /portfolio_form to this URL
+10. In urls.py we create a path to this created url
+   path("portfolio/<int:portfolio_id>/project_form", views.createProject, name='project_form),
+## This links the button on the student details page to the form created in other steps to update the students portfolio
 
 # 9. Portfolio Form Update
 
@@ -70,3 +126,6 @@ merge your_sprint_branch_here
 # Resources
 1. Setting Up Bootstrap 
     * https://ngangasn.com/how-to-use-bootstrap-5-with-django-the-right-way/?expand_article=1#google_vignette 
+2. Student List and Student Detail Page
+    * https://docs.djangoproject.com/en/5.0/ref/class-based-views/generic-display/
+    * https://canvas.uccs.edu/courses/152505/pages/l13-django-model-view-template?module_item_id=2446089
