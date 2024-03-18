@@ -55,8 +55,10 @@ Style incorporates the following list of attributes. We can go through each one 
 * Be responsive 
 * Include 4 design practices in your user interface to be accessible for a wide range of abilities.
 
-1. A Navigation bar is made within our base template, as it will be follow us from page to page. By creating a base template with our nav bar inside, we can directly inherit that navbar within our separate HTML documents. A simple nave bar within our base template can look like the following. A navbar like this works by taking a static image from our static.py, implementing that into the top left, then creating a set of buttons within a container (we'll discuss later), then assigning links to those buttons. The links within this nav bar links to the homepage, called index, and the student list page, called student.
+1. A Navigation bar is made within our base template, as it will be follow us from page to page. By creating a base template with our nav bar inside, we can directly inherit that navbar within our separate HTML documents. A simple nave bar within our base template can look like the following. A navbar like this works by taking a static image from our static.py, implementing that into the top left, then creating a set of buttons within a container (we'll discuss later), then assigning links to those buttons. The links within this nav bar links to the homepage, called index, and the student list page, called student. An example of how a navigation bar can be inherited is also shown. 
 <img width="647" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/4a206a81-848e-4ad3-a677-35f6fe351f16">
+
+<img width="284" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/35f20bc6-cbd0-41d5-b5c4-997b79105004">
 
 2. Colors can be incorporated anywhere within our base-template or html documents. We achieve use of color through hex color codes that can be found on a website like [HTML Color Codes](https://htmlcolorcodes.com/color-picker/). We implement these via bootstrap using the following type of commands. For example, within our navbar we could implement a `style=` within our container to change its color.
 <img width="357" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/cb10fc34-12f9-4a1a-b4c9-5f727867a7af">
@@ -67,21 +69,37 @@ Style incorporates the following list of attributes. We can go through each one 
 4. Containers and Cards work to keep like information together. A Container may look like the following as it works to bunch ideas together within a class. Cards also work to bunch like ideas together, but are more stylish in their implementation. They are slightly more complicated, but use the same ideas as containers. 
  
 <img width="224" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/d11af2ff-76e2-431d-8a13-5332992ba24e">
+
 <img width="533" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/04624da8-045b-4e6c-a2ed-404acb1f91a2">
 
  * When used, containers bundle information to prevent it from touching any additional information, like so:
+
    <img width="415" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/e9c50f76-bd7d-4134-bf35-976edb413f56">
+
  * Contrastingly, Cards appear like so:
+
    <img width="233" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/0ad73479-5db0-4f0b-aa48-cc6243756a43">
 
-5. Responsiveness is utilized within containers and cards, as they allow data to move and still work across any aspect ratio.
+5. Responsiveness is utilized within containers and cards, as they allow data to move and still work across any aspect ratio. Another thing that helps responsiveness is grids. Grids allow for sections and pieces of an HTML document to be utilized for white space or data. 
+
+<img width="526" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/6f8239bd-8fe8-4410-a02f-a59c3fda94f2">
 
 6. Design practices that allow for accessible interactions for those with certain disabilities. These practices can be as simple as the use of certain colors or wording, to as difficult as audio subtitles. These posters from [Gov.UK](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/) go through a list of practices that help or determent those with certain disabilities. 
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/a29015d6-ebc8-47b8-a41e-49d7533976d2)
 
-
 # 3. Home Page
+1. For our homepage, we utilize the html file called index. First, we define our home page within `views.py` This utilizes a Function Based view unlike a Class Based View shown later. This view takes in a request. It grabs all active student portfolios from our database using the Django Framework and renders that request and all active portfolios to our index.html file. 
+<img width="677" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/6678aa7c-3505-4c3d-b07b-6109f69e7784">
+
+2. We also need a path. Since this is our home page, we won't need any indexes or id's from our database. A home page path can look like the following. We initialize index within views.py as our function we wish to utilize and then name it.
+<img width="213" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/eff8df38-b73e-42d8-a0ad-98533a1154ed">
+
+3. Moving to the HTML file itself,we define index.html and we inherit from our base template in order to get our navbar and header. Our index.html only replaces the content within our base_template.html, so we declare that block. 
+  * We define a header, and a second header as titles.
+  * Then, using our active student portfolios that were passed from our view, we iterate for some portfolio within our variable and display the student who owns it and its title using database queries.
+  * We then end our for and block 
+<img width="352" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/4b45de73-76e5-4474-a08d-39bbf091d0fc">
 
 # 4. Portfolio Details
 
@@ -164,6 +182,7 @@ merge your_sprint_branch_here
     * https://www.w3schools.com/html/html_colors.asp
     * https://www.w3schools.com/bootstrap5/bootstrap_buttons.php
     * https://www.w3schools.com/bootstrap5/bootstrap_containers.php
+    * https://getbootstrap.com/docs/4.0/layout/grid/
     * https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 3. Student List and Student Detail Page
     * https://docs.djangoproject.com/en/5.0/ref/class-based-views/generic-display/
