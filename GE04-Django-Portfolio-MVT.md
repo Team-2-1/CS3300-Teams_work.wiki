@@ -47,6 +47,25 @@
 5. You may want to go back into your djvenv terminal and do `pip freeze > 'requirements.txt'` In order to update your requirements. This is not necessary, but I did so since we downloaded a new tool. 
 # 2. Style
 
+Style incorporates the following list of attributes. We can go through each one by one:
+* Navigation menu for the home page and the students page
+* Incorporate at least two colors other than black or white
+* Buttons for creating, viewing, updating and deleting
+* A way to layout projects in a portfolio such as Card & Containers
+* Be responsive 
+* Include 4 design practices in your user interface to be accessible for a wide range of abilities.
+
+1. A Navigation bar is made within our base template, as it will be follow us from page to page. By creating a base template with our nav bar inside, we can directly inherit that navbar within our separate HTML documents. A simple nave bar within our base template can look like the following. A navbar like this works by taking a static image from our static.py, implementing that into the top left, then creating a set of buttons within a container (we'll discuss later), then assigning links to those buttons. The links within this nav bar links to the homepage, called index, and the student list page, called student.
+<img width="647" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/4a206a81-848e-4ad3-a677-35f6fe351f16">
+
+2. Colors can be incorporated anywhere within our base-template or html documents. We achieve use of color through hex color codes that can be found on a website like [HTML Color Codes](https://htmlcolorcodes.com/color-picker/). We implement these via bootstrap using the following type of commands. For example, within our navbar we could implement a `style=` within our container to change its color.
+<img width="357" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/cb10fc34-12f9-4a1a-b4c9-5f727867a7af">
+
+3. Buttons are used by bootstrap to accept input and handle redirects. A Button within code can look like the following. They were used in this GE04 to handle redirections to forms and to our various detail pages. They can be put virtually anywhere. You can also define classes for button groups and change the color of buttons. Learn more [here](https://www.w3schools.com/bootstrap5/bootstrap_buttons.php).
+<img width="506" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/78a5c7c3-40fc-4605-8411-58843a86677d">
+
+
+
 # 3. Home Page
 
 # 4. Portfolio Details
@@ -126,6 +145,9 @@ merge your_sprint_branch_here
 # Resources
 1. Setting Up Bootstrap 
     * https://ngangasn.com/how-to-use-bootstrap-5-with-django-the-right-way/?expand_article=1#google_vignette 
-2. Student List and Student Detail Page
+2. Style
+    * https://www.w3schools.com/html/html_colors.asp
+    * https://www.w3schools.com/bootstrap5/bootstrap_buttons.php
+3. Student List and Student Detail Page
     * https://docs.djangoproject.com/en/5.0/ref/class-based-views/generic-display/
     * https://canvas.uccs.edu/courses/152505/pages/l13-django-model-view-template?module_item_id=2446089
