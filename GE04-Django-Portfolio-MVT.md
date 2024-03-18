@@ -17,7 +17,7 @@
 
 3. Home Page
 
-4. Portfolio Details
+4. Portfolio Details (Andrew)
 
 5. Create/Update Project Form
 
@@ -101,7 +101,36 @@ Style incorporates the following list of attributes. We can go through each one 
   * We then end our for and block 
 <img width="352" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/4b45de73-76e5-4474-a08d-39bbf091d0fc">
 
-# 4. Portfolio Details
+# 4. Portfolio Details (Andrew)
+
+**- Step 1:**
+
+* Templates are HTML files with embedded Django template language.
+* In your templates directory within your app, you'll create HTML templates for rendering portfolio information.
+* You can use Django template tags and filters to dynamically display data passed from views.
+* Example template for displaying portfolio details (portfolio/detail.html):
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/e88fc36b-9d53-4438-b0c5-36bad1cbcb42)
+
+**- Step 2: **
+
+* Views are Python functions or classes that handle HTTP requests and return HTTP responses.
+* In your views.py file within your portfolio app directory, you'll define functions or classes to handle portfolio-related functionality.
+***For example, you might have views for listing portfolio items, displaying details of a specific portfolio item, adding/editing portfolio items, etc.
+* Views interact with models to fetch data from the database and render templates with that data.
+* You will be creating a portfolio_detail(s).html template. This template will be how you design your HTML webpage using different styles (buttons) to
+implement CRUD operations.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/e03f3be5-5610-4aec-a545-832defeb9f6a)
+
+- Step 3: 
+
+* URL patterns map URLs to views.
+* In your urls.py file within your portfolio app directory, you'll define URL patterns for different portfolio-related views.
+* You might also include URL patterns for listing portfolio items, adding/editing portfolio items, etc.
+* Example URL pattern for displaying portfolio details:
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/ad7cef3a-1990-4db4-a3ab-10dae72b8ca4)
 
 # 5. Create/Update Project Form
 
