@@ -17,7 +17,7 @@
 
 3. Home Page
 
-4. Portfolio Details (Andrew)
+4. Portfolio Details
 
 5. Create/Update Project Form
 
@@ -132,7 +132,39 @@ implement CRUD operations.
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/ad7cef3a-1990-4db4-a3ab-10dae72b8ca4)
 
-# 5. Create/Update Project Form
+# 5. Create/Update Project Form (Andrew)
+
+**Step 1:**
+
+* First, define a model in your Django app's models.py file to represent the project details. This will define the fields that your form will have.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/f360667d-6e89-47d6-9670-2df132e6d90d)
+
+**Step 2:**
+
+* Next, create a form class in a forms.py file within your app directory. This form class will be used to generate HTML forms based on your model.
+* You can use Django's ModelForm to create a form automatically from a model.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/867f66bf-a994-493b-8540-c48613c76bc3)
+
+**Step 3:**
+
+* Create views to handle form rendering, form submission, and form updating.
+* Use form_class attribute to specify the form class you created.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/7c765a42-63ca-4897-9931-b09dd5c333d6)
+
+**Step 4:**
+
+* Create HTML templates for your create and update views. These templates will render your form.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/cd1026be-93cf-433f-a5e1-7c3b65a56c2f)
+
+**Step 5:**
+
+* Finally, set up URL patterns in your urls.py file to map URLs to your views.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/2e0db239-c11d-4c41-9863-bad844544a29)
 
 # 6. Delete Form
 
