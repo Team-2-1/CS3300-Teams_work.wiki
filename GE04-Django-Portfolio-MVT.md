@@ -64,6 +64,21 @@ Style incorporates the following list of attributes. We can go through each one 
 3. Buttons are used by bootstrap to accept input and handle redirects. A Button within code can look like the following. They were used in this GE04 to handle redirections to forms and to our various detail pages. They can be put virtually anywhere. You can also define classes for button groups and change the color of buttons. Learn more [here](https://www.w3schools.com/bootstrap5/bootstrap_buttons.php).
 <img width="506" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/78a5c7c3-40fc-4605-8411-58843a86677d">
 
+4. Containers and Cards work to keep like information together. A Container may look like the following as it works to bunch ideas together within a class. Cards also work to bunch like ideas together, but are more stylish in their implementation. They are slightly more complicated, but use the same ideas as containers. 
+ 
+<img width="224" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/d11af2ff-76e2-431d-8a13-5332992ba24e">
+<img width="533" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/04624da8-045b-4e6c-a2ed-404acb1f91a2">
+
+ * When used, containers bundle information to prevent it from touching any additional information, like so:
+   <img width="415" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/e9c50f76-bd7d-4134-bf35-976edb413f56">
+ * Contrastingly, Cards appear like so:
+   <img width="233" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/0ad73479-5db0-4f0b-aa48-cc6243756a43">
+
+5. Responsiveness is utilized within containers and cards, as they allow data to move and still work across any aspect ratio.
+
+6. Design practices that allow for accessible interactions for those with certain disabilities. These practices can be as simple as the use of certain colors or wording, to as difficult as audio subtitles. These posters from [Gov.UK](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/) go through a list of practices that help or determent those with certain disabilities. 
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/a29015d6-ebc8-47b8-a41e-49d7533976d2)
 
 
 # 3. Home Page
@@ -148,6 +163,8 @@ merge your_sprint_branch_here
 2. Style
     * https://www.w3schools.com/html/html_colors.asp
     * https://www.w3schools.com/bootstrap5/bootstrap_buttons.php
+    * https://www.w3schools.com/bootstrap5/bootstrap_containers.php
+    * https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 3. Student List and Student Detail Page
     * https://docs.djangoproject.com/en/5.0/ref/class-based-views/generic-display/
     * https://canvas.uccs.edu/courses/152505/pages/l13-django-model-view-template?module_item_id=2446089
