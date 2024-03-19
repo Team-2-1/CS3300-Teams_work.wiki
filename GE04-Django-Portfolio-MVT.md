@@ -4,7 +4,7 @@
 
 (Scrum Lead)
 
-* Damon Domke  (Scrum Coach)  - 
+* Damon Domke  (Scrum Coach)  - Sections 6,9
 * Camilla Lucero              - Sections 1,2,3
 * David Klunk (Tech Lead)     - Section 7,8
 * Andrew Stokey               - Section 4,5
@@ -167,6 +167,25 @@ implement CRUD operations.
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/2e0db239-c11d-4c41-9863-bad844544a29)
 
 # 6. Delete Form
+
+Here a Popup Page with a confirmation on deleting an project will be made
+
+Step 1: Add the following code to your urls.py under url_patterns
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/6af3b324-7c51-4877-8699-7cc1516b2ec6)
+
+Step 2: Add a new HTML page for the delete Project Page with the following code
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/21caee09-6052-4d6a-9a69-b670e888f74c)
+
+Step 3: Update your views.py with the following code to ensure the page has the correct resources to pull from for the project deletion page
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/4a2010c8-81fe-4d13-b38d-b79d001d7e52)
+
+Step 4: After this refresh your page and go to your projects list page and select delete. It should bring you to this page
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/c8831dbe-a8c3-41c5-9fa7-7f9a6c591371)
+
 
 # 7. Student List
 ## For this project I used Class Based Views
