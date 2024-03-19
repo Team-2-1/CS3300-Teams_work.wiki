@@ -249,6 +249,25 @@ Step 4: After this refresh your page and go to your projects list page and selec
 
 # 9. Portfolio Form Update
 
+Step 1: Go to the model that represents the portfolio details. This will define the fields that your form will have.
+
+
+Step 2: Next, use the form class in a forms.py file and edit the form to look similar to that of the update project form. 
+]
+
+Step 3: Add to your views to handle form simlilar to that of delteing or creating forms
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/6147113e-3260-48e4-9ddb-0ba63a4f46ec)
+
+(Make sure you change these variables to support updating portfolio rather than deleting a project
+
+Step 4: Create HTML templates update view. The template will bring your forum into visual for the user
+
+Step 5: Update your urls.py to provide a path that will host your new updated forum
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/41b43f4b-1427-4a4f-a8d4-233ea26fcade)
+
+
 # Merge Reminder
 Once all the steps above have been verified for accuracy, ensure to merge your sprint branch into the main branch
 
