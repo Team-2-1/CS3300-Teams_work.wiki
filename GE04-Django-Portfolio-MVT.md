@@ -11,25 +11,25 @@
 
 # Table of Contents
 
-1. Setup Bootstrap
+1. Setup Bootstrap - Camilla
 
-2. Style
+2. Style - Camilla
 
-3. Home Page
+3. Home Page - Camilla
 
-4. Portfolio Details
+4. Portfolio Details - Andrew
 
-5. Create/Update Project Form
+5. Create/Update Project Form - Andrew
 
-6. Delete Form
+6. Delete Form - Damon
 
-7. Student List
+7. Student List - David
 
-8. Student Detail Page
+8. Student Detail Page - David
 
-9. Portfolio Form Update
+9. Portfolio Form Update - Damon
 
-# 1. Setup Bootstrap
+# 1. Setup Bootstrap - Camilla
 1. Begin by activating your Django Environment using the following command: `djvenv\Scripts\activate.bat`
 2. Now, enter the following command to start the download of Bootstrap5 (not v5, they are different and may not work): `pip install django-bootstrap5`
 3. Once installed, now implement the following text into your settings.py file within your portfolio_app:
@@ -45,7 +45,8 @@
        
         <img width="296" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/91ec697f-6d37-4fad-b8ac-59e1b1824f71">
 5. You may want to go back into your djvenv terminal and do `pip freeze > 'requirements.txt'` In order to update your requirements. This is not necessary, but I did so since we downloaded a new tool. 
-# 2. Style
+
+# 2. Style - Camilla
 
 Style incorporates the following list of attributes. We can go through each one by one:
 * Navigation menu for the home page and the students page
@@ -88,7 +89,7 @@ Style incorporates the following list of attributes. We can go through each one 
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/a29015d6-ebc8-47b8-a41e-49d7533976d2)
 
-# 3. Home Page
+# 3. Home Page - Camilla
 1. For our homepage, we utilize the html file called index. First, we define our home page within `views.py` This utilizes a Function Based view unlike a Class Based View shown later. This view takes in a request. It grabs all active student portfolios from our database using the Django Framework and renders that request and all active portfolios to our index.html file. 
 <img width="677" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/6678aa7c-3505-4c3d-b07b-6109f69e7784">
 
@@ -101,7 +102,7 @@ Style incorporates the following list of attributes. We can go through each one 
   * We then end our for and block 
 <img width="352" alt="image" src="https://github.com/Team-2-1/CS3300-Teams_work/assets/114192145/4b45de73-76e5-4474-a08d-39bbf091d0fc">
 
-# 4. Portfolio Details (Andrew)
+# 4. Portfolio Details - Andrew
 
 **- Step 1:**
 
@@ -132,7 +133,7 @@ implement CRUD operations.
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/ad7cef3a-1990-4db4-a3ab-10dae72b8ca4)
 
-# 5. Create/Update Project Form (Andrew)
+# 5. Create/Update Project Form - Andrew
 
 **Step 1:**
 
@@ -166,7 +167,7 @@ implement CRUD operations.
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/2e0db239-c11d-4c41-9863-bad844544a29)
 
-# 6. Delete Form
+# 6. Delete Form - Damon
 
 Here a Popup Page with a confirmation on deleting an project will be made
 
@@ -187,7 +188,7 @@ Step 4: After this refresh your page and go to your projects list page and selec
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/c8831dbe-a8c3-41c5-9fa7-7f9a6c591371)
 
 
-# 7. Student List
+# 7. Student List - David
 ## For this project I used Class Based Views
 1. In views.py include the following files
    from django.views.generic import ListView
@@ -221,7 +222,7 @@ Step 4: After this refresh your page and go to your projects list page and selec
 ## This connects the link from index.html to the student detail page.
 
 
-# 8. Student Detail Page
+# 8. Student Detail Page - David
 1. In views.py include the following files
    from django.views.generic import ListView
    from django.views.generic import DetailView(This is for the Detail Pages)
