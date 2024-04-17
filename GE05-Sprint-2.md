@@ -16,6 +16,74 @@
 5. Sources
 
 # 1. Role-Based - David
+## Why use role-based permissions?
+Role-based permissions offer a simple implementation of access management that is less error prone than assigning permissions on a user-by-user basis
+
+## Steps
+1. File Setup
+2. Create roles
+3. Associate models with roles
+4. Registration
+5. Restrict Access
+
+## File Setup
+1. In settings.py: Add 'import os' to your imports
+2. In settings.py: Within the brackets of TEMPLATES.DIRS add 'os.path.join(BASE_DIR, 'templates')
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/74f9293e-9562-493d-a47f-0b710d92bd8f)
+
+3. In urls.py: Add include to the import from django.urls
+4. In urls.py: Add 'path('accounts/', include('django.contrib.auth.urls'))'
+### This creates the following URLS
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/4de94c74-b2cc-4741-beb9-f93720c8600c)
+
+5. Unzip registration templates into your template folder - Zip provided in sharedrive
+6. Within the registration templates, modify the extends statement to reference your base_template from portfolio_app
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/e354f728-a2ac-45c0-8232-e1581a2d8b2b)
+
+## Create Roles
+1. Launch your server and access the admin panel: Default 127.0.0.1:8000/admin
+2. Select 'Add' on the Groups panel
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/c7ca9961-b054-4518-bed8-2a16d5e9221d)
+
+3. Name your group and Save
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/85b79857-01ad-48e2-ac17-86db8c696dda)
+
+## Associate Models with Roles
+1. Within models.py: Add 'from django.contrib.auth.models import User'
+2. Within models.py: Add a OneToOneField to the models that will carry roles
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/9fd1d573-6146-4b5d-9421-da5b898cb4af)
+
+# Registration
+1. In forms.py: Add 'from django.contrib.auth.forms import UserCreationForm' and 'from django.contrib.auth.models import User'
+2. In forms.py: Create a new class, CreateUserForm
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/70072d63-6bcf-4de9-99bc-cb62ee3e9429)
+
+3. In urls.py: Add a new path for registration, "path('accounts/register/', views.registerPage, name = 'register_page')"
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/005b9f35-02f0-4349-8ce1-36a07e9be610)
+
+
+4. In views.py: Add UserCreationForm to your import from .forms, or use 'from .forms import *'
+5. In views.py: define a new function, registerPage(request)
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/5b269d5e-84a1-48f7-8c98-54840b0d111d)
+
+###
+The lines of this function return a blank form on first load by skipping the if statement for a POST request
+Once the check of form validity succeeds: variables are initiated with data from the form, the created users user-group is populated along with required fields for the model and then saved into a new model. 
+
+## Restrict Access
+1. Within views.py: Add the following imports 'from django.contrib.auth.decorators import login_required' AND 'from .decorators import *'
+2. Create a new file: decorators.py
+3. Within decorators.py we can define custom decorators
+4. The following custom decorator checks the users assigned roles and compares them against the required roles of a function
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/4b8ba64b-abf8-4183-acee-3f0c51c647e9)
+
+5. Within views.py: Identify functionality that you want to restrict to specific roles
+6. Adding the decorator "@login_required(login_url='login')" restricts access to a view to only those who are logged in. The optional argument, login_url, redirects the user automatically to your login page
+7. Adding the decorator "@allowed_users(allowed_roles=[a,b])" restricts the function to those who have the roles specified in the passed array argument. 
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/98335929/77777373-f497-4b5b-a8c1-e4fb3ce746ba)
+
+### When a user attempts to access the createStrat function, via button press, django checks if the user is logged-in redirecting to login if not. Then checks if the logged in user has access to the raid_leader role. If they do they are directed to the relevant page, otherwise they are directed to an error message. 
+
 
 
 # 2. Object Based - Damon
