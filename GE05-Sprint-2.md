@@ -92,9 +92,21 @@ Once the check of form validity succeeds: variables are initiated with data from
 This testing is configured with the user in mind. Therefore, imagine you are going through the user story and testing every combination of actions a user may take. The importance of creating all instances of testing helps insure the user won’t end up someplace they shouldn’t or corrupt the database by entering unusual information/pathways
 
 ## How?
-To do this we will create methods within your models for each of the models. At least one will be needed for each relationship from model to model and each model to it’s own methods that are not test methods.
+To do this we will create methods within a test class that enact attempts of creating, editing or deleting information within an object. 
 
-The below process will teach you how to write these tests. Repeat as many times as needed for all possible instances your user will interact with the database and application:
+The below process will teach you how to write these tests. Other than class encasing all the tests, repeat as many times as needed for all possible instances your user will interact with the database and application:
+
+## Steps:
+
+1. Put the following code for in your models.py for the encasing test class and the first methods for testing a that objects can be created with a relationship correctly. Remember to change the variable and object names so that they fit your code.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/10d4cb47-7edd-4618-bc38-fd7c48da8e13)
+
+2. Make sure you add this import to the top of your models.py
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/bd550cc0-0a71-4f57-b137-8919bf9c65f2)
+
+
 
 
 # 3 Unit Testing - Camilla
@@ -198,6 +210,7 @@ Unit testing is used to make testing faster as manual testing of hundreds of dif
 
 
 2. Object-Based - Damon
+
 [Object Oriented Testing in Software Testing - GeeksforGeeks](https://www.geeksforgeeks.org/object-oriented-testing-in-software-testing/)
 [Class10_OO_Testing.pdf (iit.edu)](http://www.cs.iit.edu/~oaldawud/Slides/Class10_OO_Testing.pdf)
 [Difference between Object-Oriented Testing and Conventional Testing - javatpoint](https://www.javatpoint.com/difference-between-object-oriented-testing-and-conventional-testing)
