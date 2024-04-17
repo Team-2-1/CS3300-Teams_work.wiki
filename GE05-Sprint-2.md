@@ -87,6 +87,14 @@ Once the check of form validity succeeds: variables are initiated with data from
 
 
 # 2. Object Based - Damon
+## What is Object Oriented Testing?
+
+This testing is configured with the user in mind. Therefore, imagine you are going through the user story and testing every combination of actions a user may take. The importance of creating all instances of testing helps insure the user won’t end up someplace they shouldn’t or corrupt the database by entering unusual information/pathways
+
+## How?
+To do this we will create methods within your models for each of the models. At least one will be needed for each relationship from model to model and each model to it’s own methods that are not test methods.
+
+The below process will teach you how to write these tests. Repeat as many times as needed for all possible instances your user will interact with the database and application:
 
 
 # 3 Unit Testing - Camilla
