@@ -96,9 +96,13 @@ To do this we will create methods within a test class that enact attempts of cre
 
 The below process will teach you how to write these tests. Other than class encasing all the tests, repeat as many times as needed for all possible instances your user will interact with the database and application:
 
+## Setup:
+
+Create a new file named test_models.py
+
 ## Steps:
 
-1. Put the following code for in your models.py for the encasing test class and the first methods for testing a that objects can be created with a relationship correctly. Remember to change the variable and object names so that they fit your code.
+1. Put the following code for in your test_models.py for the encasing test class and the first methods for testing a that objects can be created with a relationship correctly. Remember to change the variable and object names so that they fit your code.
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/10d4cb47-7edd-4618-bc38-fd7c48da8e13)
 
@@ -106,7 +110,37 @@ The below process will teach you how to write these tests. Other than class enca
 
 ![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/bd550cc0-0a71-4f57-b137-8919bf9c65f2)
 
+3. Run manage.py test (model you want to test here) and you should receive a message that runs some tests for you.
 
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/6b447163-3925-42e8-adb1-78913a753b57)
+
+This form of testing will create a test database for you and then destroy it upon completion of the tests to ensure your database remains uncorrupted.
+
+4. If you create a method for each one of your relationships within a model and then run the test. You'll be able to ensure creation of an object works correctly. This includes the relationships between 2 models.
+
+## Model to Method
+
+1. Decide a method you would like to test.
+
+2. Create a method within your testing class of your test_models.py that looks similar to the one below. (Notes on how to modify after the picture)
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/0afd2e5f-c1b7-4ee0-909e-1ec9975cb1f5)
+
+Each of the objects you see here are objects that interact due to your method. Therefore, in the case we have 3 but you could have as many as needed to interact for one method.
+
+Note: This step needs to be taken after the initial creation of models testing to ensure higher level errors are not occurring
+
+3. Place the test line at the end of the method for the intended result of the test.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/123004151/a2e4543f-6dd4-4403-86be-89e946c5b1dc)
+
+4. Run your manage.py test (insert previous testline here) and the same test as before will run with the additional method being tested.
+
+5. If you made it this far with no errors, you have ensured one method will work correctly given the arguments in your resulting test case.
+
+6. Repeat the Model to Method testing for each Method in the model you are working on
+
+7. Go back to the beginning and test a new class/model and then its methods.
 
 
 # 3 Unit Testing - Camilla
