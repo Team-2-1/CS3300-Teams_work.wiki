@@ -198,7 +198,10 @@ Unit testing is used to make testing faster as manual testing of hundreds of dif
 
 
 2. Object-Based - Damon
-
+[Object Oriented Testing in Software Testing - GeeksforGeeks](https://www.geeksforgeeks.org/object-oriented-testing-in-software-testing/)
+[Class10_OO_Testing.pdf (iit.edu)](http://www.cs.iit.edu/~oaldawud/Slides/Class10_OO_Testing.pdf)
+[Difference between Object-Oriented Testing and Conventional Testing - javatpoint](https://www.javatpoint.com/difference-between-object-oriented-testing-and-conventional-testing)
+https://www.youtube.com/watch?v=IKnp2ckuhzg
 
 3. Unit Testing - Camilla
 * https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing
