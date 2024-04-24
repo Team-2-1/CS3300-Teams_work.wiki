@@ -236,7 +236,71 @@ Unit testing is used to make testing faster as manual testing of hundreds of dif
 ## How To Execute Tests
 4. Within your Django environment, use the command `python manage.py test` and all tests will be executed. If you wish to change the amount of information you recieve, you can change the verbosity on a level from 0 to 3, like so: `python manage.py test --verbosity 2`. Additionally, you can test individual functions. See more [here](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing).
 
-# 4. Integration Testing - Andrew
+# 4. Integration Testing (Using Selenium) - Andrew
+
+**Why do we use Integration Testing?**
+Integration testing is essential for uncovering issues that may not be readily apparent through the examination of individual units or the entire application. By focusing on the interaction between various components of the application, it aids in the detection of defects that may arise from the interplay of these parts, which can be difficult to identify or replicate otherwise.
+
+* Step 1: Selenium install
+
+First step is to install Selenium on your local machine. You can either navigate to your working environment, or install it at a base level by running the command: (Note, you can run a -U command to update if already installed)
+
+pip install Selenium
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/903ff84d-a14b-4556-9d11-8adc3cdb0b36)
+
+* Step 2: Installing required modules
+
+Install the webdriver you plan on using. (Note, you can run a -U command to update if already installed)
+
+pip install webdriver 
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/16831566-4e4e-437f-a85b-535c92a960ae)
+
+Also ensure you install GeckoDriver if using this manager specifically:
+
+pip install geckodriver
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/f6d0a562-7287-4a67-aa2e-f2f04967189f)
+
+Step 3: Creating Integration Suite
+
+Next we want to create our integration_testing suite in our Django Environment. This will house all .py files being used to test varying things.
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/0aae4c39-6669-4349-b6d2-a6af9ee320cc)
+
+
+Step 4: Writing Integration Tests!
+
+You will need to write some integration tests based upon your specific app. 
+
+Examples: (Pulled from Lecture): (Showing Selenium opening a Firefox browser)
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/64e0888b-4449-4990-bd31-2808514873b3)
+
+
+Step 5: Set up Testing Environment:
+
+Add test DB to settings.py located in Django environment:
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/9c14f141-4bfb-4205-bdf0-265776d3d740)
+
+This DB will be used for all Integration/Unit testing.
+
+Step 6: Setup Test Runner:
+
+Add a TEST_RUNNER constant to settings.py
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/478f24bf-c510-4dc3-bcda-53f88843fd94)
+
+Step 7: Running Integration Testing
+
+Execute your integration tests using Django's test runner. You can run all tests using the following command:
+
+![image](https://github.com/Team-2-1/CS3300-Teams_work/assets/122561645/a466ad34-f478-4043-bb46-6eafe572529b)
+
+Step 8: Analyze results
+
 
 
 # 5. Sources
@@ -260,3 +324,10 @@ https://www.youtube.com/watch?v=IKnp2ckuhzg
 
 4. Integration Testing - Andrew
 
+* https://circleci.com/blog/unit-testing-vs-integration-testing/#:~:text=Integration%20testing%20helps%20find%20issues,challenging%20to%20track%20or%20reproduce. 
+
+* https://atharvashah.netlify.app/posts/tech/django-testing-guide/#setting-up-selenium-webdriver-for-django-applications
+
+* https://www.lambdatest.com/selenium
+
+* ChatGPT
